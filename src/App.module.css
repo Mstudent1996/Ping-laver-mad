@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap');
+
+body {
+  background: #ACDDE7;
+  background: linear-gradient(0deg,rgba(172, 221, 231, 1) 0%, rgba(209, 177, 203, 1) 100%);
+}
+
+.appContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainContent {
+  flex: 1;
+  margin-top: 120px;
+}
+
+h1, h2, .h3 {
+  font-family: 'Architects Daughter';
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+  font-size: 30px;
+}
+
+p {
+  color: white;
+}

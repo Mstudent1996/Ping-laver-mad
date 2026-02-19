@@ -1,0 +1,23 @@
+.emptyFridgeContainer {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: black;
+}
+
+.header {
+    color: black!important;
+}
+
+h2, h3, p, .foundRecipes {
+    text-align: center;
+}
+
+.emptyFridgeHeading {
+    color: black;
+}
+
+.infoText, .foundRecipes {
+    color: black;
+}

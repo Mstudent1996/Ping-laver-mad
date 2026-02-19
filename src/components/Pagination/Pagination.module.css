@@ -1,0 +1,16 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.button {
+    background-color: #2978A0;
+}
+
+.button:hover {
+    background-color: #4796be;
+}

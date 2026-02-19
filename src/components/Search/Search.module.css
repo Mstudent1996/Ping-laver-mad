@@ -1,0 +1,14 @@
+.searchPanel {
+    display: flex;
+    justify-content: center;
+}
+
+.searchBar {
+    width: 300px;
+    text-align: center;
+    background-color: #ACDDE7;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+}

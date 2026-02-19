@@ -1,0 +1,68 @@
+.recipeContainer {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.recipeImg {
+    width: 100%;
+    padding: 10px;
+    height: 400px;
+    object-fit: cover;
+    position: relative;
+}
+
+.button {
+    margin-left: 10px;
+    position: absolute;
+    bottom: 135px;
+    left: 20px;
+    background-color: #2978A0;
+}
+
+.button:hover {
+    background-color: #ACDDE7;
+    color: rgb(0, 0, 0);
+    border: none;
+}
+
+.info {
+    background-color: #2978A0;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 60px;
+    margin-top: -20px;
+}
+
+.tipContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #2978A0;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.tipsLogo {
+    height: 100px;
+    object-fit: cover;
+}
+
+.infoContainer {
+    background-color: #2978A0;
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.infoHeading {
+    color: white;
+}

@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.heroSection {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    overflow: hidden;
+}
+  
+.heroImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+  
+.heroContent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+  
+.heroHeading {
+    color: white;
+    margin-bottom: 16px;
+    font-size: 40px;
+}
+  
+.heroLogo {
+    width: 150px;
+    margin-bottom: 16px;
+}
+  
+.infoContainer {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 8px;
+    height: 50px;
+}
+
+.featuredContainer {
+    margin-top: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+}
+
+
+.recipeList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 34px;
+    padding: 20px;
+}
+  
+.recipeCard {
+    background-color: #2978A0;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    height: 450px;
+}
+
+.recipeImg {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.typeContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.buttonContainer {
+    display: flex;
+    gap: 10px;
+}
+
+.button {
+    background-color: #ACDDE7;
+    color: black;
+}
+
+.button:hover {
+    background-color: #6cc3d4;
+    color: white;
+}
+
+.types {
+    position: relative; 
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+    overflow: hidden;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.typesText {
+    background-color: rgba(0, 0, 0, 0.5); 
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 0.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    z-index: 1;
+}
+
+.typesText:hover {
+    background-color:white;
+    color: black;
+}
+
+.aftensmad {
+    background-image: url("../../../public/assets/Types/aftensmad.jpg");
+    object-fit: cover;
+}
+
+.frokost {
+    background-image: url("../../../public/assets/Types/lunch.png");
+    object-fit: cover;
+}
+
+.dessert {
+    background-image: url("../../../public/assets/Types/dessert.jpg");
+    object-fit: cover;
+}
+
+.glutenfri {
+    background-image: url("../../../public/assets/Types/glutenfree.png");
+    object-fit: cover;
+}
+
+.hurtigt {
+    background-image: url("../../../public/assets/Types/quickfood.jpg");
+    object-fit: cover;
+}
+
+.italiensk {
+    background-image: url("../../../public/assets/Types/italian.png");
+    object-fit: cover;
+}
+
+.sommermad {
+    background-image: url("../../../public/assets/Types/summerfood.jpg");
+    object-fit: cover;
+}
+
+.sundt {
+    background-image: url("../../../public/assets/Types/healthy.jpg");
+    object-fit: cover;
+}
+
+.tilbehør {
+    background-image: url("../../../public/assets/Types/sides.jpg");
+    object-fit: cover;
+}
+
+.vegetarisk {
+    background-image: url("../../../public/assets/Types/vegetarian.jpg");
+    object-fit: cover;
+}
+
+.vegansk {
+    background-image: url("../../../public/assets/Types/vegan.jpg");
+    object-fit: cover;
+}
+
+.ctaContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.ctaIcon {
+    height: 200px;
+}
+
+.ctaHeading {
+    color: black;
+}
+
+.ctaButton {
+    color: white;
+    background-color: #2978A0;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.ctaButton:hover {
+    background-color: #4796be;
+    color: white;
+}

@@ -1,0 +1,1519 @@
+[
+  {
+    "id": 1,
+    "title": "Grillet grøntsagslasagne",
+    "image": "/assets/Recipes/Groentsagslasagne.jpg",
+    "time": "46 min",
+    "type": ["Sommermad", "Sundt", "Hurtigt"],
+    "servings": 2,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "2 stk pasta",
+      "3 dl squash",
+      "2 spsk hvidløg",
+      "3 spsk squash",
+      "1 spsk æg"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Steg ingredienserne på en pande i olie.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Cremet risotto med svampe",
+    "image": "/assets/Recipes/svamperisotto.jpg",
+    "time": "38 min",
+    "type": ["Vegansk", "Hurtigt"],
+    "servings": 3,
+    "tip": "Tilføj lidt citronsaft for ekstra friskhed.",
+    "ingredients": [
+      "1 stk squash",
+      "1 spsk olivenolie",
+      "2 spsk karry",
+      "1 dl quinoa",
+      "3 dl peberfrugt"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Server varm – gerne med frisk brød.",
+      "Bland det hele sammen i en stor skål.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Veganske tacos",
+    "image": "/assets/Recipes/vegantaco.jpg",
+    "time": "59 min",
+    "type": ["Vegansk", "Frokost"],
+    "servings": 2,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "3 stk squash",
+      "1 spsk æg",
+      "1 dl aubergine",
+      "2 dl squash",
+      "1 spsk pasta"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Server varm – gerne med frisk brød.",
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Kikærtefrikadeller",
+    "image": "/assets/Recipes/kikaertefrikadeller.jpg",
+    "time": "17 min",
+    "type": ["Hurtigt"],
+    "servings": 4,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "1 stk kokosmælk",
+      "3 dl løg",
+      "1 stk squash",
+      "3 spsk fløde",
+      "3 spsk hvidløg",
+      "3 spsk basilikum"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Lad retten simre i 10 minutter.",
+      "Server varm – gerne med frisk brød.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Aubergine gratin",
+    "image": "/assets/Recipes/auberginegratin.jpg",
+    "time": "28 min",
+    "type": ["Vegetarisk", "Frokost", "Sundt"],
+    "servings": 4,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "2 stk tomater",
+      "2 spsk feta",
+      "2 dl mælk",
+      "3 stk karry",
+      "1 stk basilikum",
+      "1 stk feta",
+      "1 spsk squash"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Hak grøntsagerne groft.",
+      "Steg ingredienserne på en pande i olie.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Kartoffelsalat med dild",
+    "image": "/assets/Recipes/dill-potatosalad.jpg",
+    "time": "54 min",
+    "type": ["Glutenfri"],
+    "servings": 2,
+    "tip": "Drys med ristede nødder for knas.",
+    "ingredients": [
+      "2 stk fløde",
+      "2 dl kokosmælk",
+      "3 spsk karry",
+      "1 dl tomater",
+      "2 spsk quinoa",
+      "2 spsk karry",
+      "1 stk spinat"
+    ],
+    "instructions": [
+      "Steg ingredienserne på en pande i olie.",
+      "Smag til med salt, peber og citron.",
+      "Lad retten simre i 10 minutter.",
+      "Forvarm ovnen til 200 grader.",
+      "Hak grøntsagerne groft."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Bagt hokkaido med quinoa",
+    "image": "/assets/Recipes/bagt-hokkaido.png",
+    "time": "30 min",
+    "type": ["Sommermad"],
+    "servings": 6,
+    "tip": "Prøv at tilsætte lidt chili for ekstra varme.",
+    "ingredients": [
+      "3 spsk dijonsennep",
+      "1 spsk aubergine",
+      "1 stk kikærter",
+      "3 dl fløde",
+      "1 spsk quinoa",
+      "3 dl dijonsennep"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Server varm – gerne med frisk brød.",
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Sommerwraps",
+    "image": "/assets/Recipes/sommerwraps.jpg",
+    "time": "15 min",
+    "type": ["Vegansk"],
+    "servings": 5,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "1 spsk spinat",
+      "3 spsk tomater",
+      "1 stk fløde",
+      "1 dl løg",
+      "3 dl spinat",
+      "2 spsk squash",
+      "1 spsk kokosmælk"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Lad retten simre i 10 minutter.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Forvarm ovnen til 200 grader.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Vegetarisk curry",
+    "image": "/assets/Recipes/vegetarian-curry.jpg",
+    "time": "49 min",
+    "type": ["Hurtigt", "Frokost", "Sundt"],
+    "servings": 6,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "3 dl karry",
+      "2 stk aubergine",
+      "2 dl fløde",
+      "2 stk basilikum",
+      "1 dl hvidløg",
+      "3 stk squash",
+      "2 stk løg",
+      "3 dl kikærter"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Hak grøntsagerne groft.",
+      "Smag til med salt, peber og citron.",
+      "Lad retten simre i 10 minutter.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Pizzasnegle",
+    "image": "/assets/Recipes/pizzasnegle.jpeg",
+    "time": "27 min",
+    "type": ["Hurtigt"],
+    "servings": 2,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "3 spsk kikærter",
+      "2 spsk olivenolie",
+      "3 dl feta",
+      "1 stk feta",
+      "3 stk olivenolie",
+      "1 dl olivenolie"
+    ],
+    "instructions": [
+      "Kog pastaen efter anvisningen på pakken.",
+      "Smag til med salt, peber og citron.",
+      "Forvarm ovnen til 200 grader.",
+      "Steg ingredienserne på en pande i olie."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Chili sin carne",
+    "image": "/assets/Recipes/chili-sin-carne.jpg",
+    "time": "51 min",
+    "type": ["Frokost", "Sommermad", "Glutenfri"],
+    "servings": 2,
+    "tip": "Drys med ristede nødder for knas.",
+    "ingredients": [
+      "1 spsk mælk",
+      "2 stk quinoa",
+      "3 dl kikærter",
+      "1 spsk olivenolie",
+      "1 spsk hvidløg",
+      "2 spsk æg",
+      "2 stk quinoa",
+      "3 dl kikærter"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Lad retten simre i 10 minutter.",
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Server varm – gerne med frisk brød."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Minestrone suppe",
+    "image": "/assets/Recipes/minestronesuppe.jpeg",
+    "time": "46 min",
+    "type": ["Italiensk", "Sommermad"],
+    "servings": 2,
+    "tip": "Drys med ristede nødder for knas.",
+    "ingredients": [
+      "2 spsk pasta",
+      "3 spsk spinat",
+      "3 stk kokosmælk",
+      "3 dl mælk",
+      "3 spsk kokosmælk",
+      "2 stk kikærter",
+      "1 stk olivenolie",
+      "1 dl tomater"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Hak grøntsagerne groft.",
+      "Lad retten simre i 10 minutter.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Vegansk ramen",
+    "image": "/assets/Recipes/vegan-ramen.jpg",
+    "time": "33 min",
+    "type": ["Italiensk", "Frokost"],
+    "servings": 2,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "3 dl dijonsennep",
+      "3 spsk fløde",
+      "1 spsk dijonsennep",
+      "3 spsk spinat",
+      "3 spsk kikærter"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Bland det hele sammen i en stor skål.",
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Blomkålssteaks",
+    "image": "/assets/Recipes/cauliflower-steak.jpeg",
+    "time": "19 min",
+    "type": ["Frokost"],
+    "servings": 2,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "3 spsk quinoa",
+      "1 stk fløde",
+      "1 dl peberfrugt",
+      "1 dl løg",
+      "1 spsk karry",
+      "2 spsk aubergine",
+      "3 dl løg"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Lad retten simre i 10 minutter.",
+      "Hak grøntsagerne groft.",
+      "Steg ingredienserne på en pande i olie.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Fyldte portobellosvampe",
+    "image": "/assets/Recipes/filled-portobello.jpg",
+    "time": "33 min",
+    "type": ["Sundt"],
+    "servings": 5,
+    "tip": "Tilføj lidt citronsaft for ekstra friskhed.",
+    "ingredients": [
+      "1 dl tomater",
+      "2 spsk karry",
+      "3 spsk aubergine",
+      "3 dl fløde",
+      "1 dl kikærter",
+      "3 dl olivenolie"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Broccolisalat",
+    "image": "/assets/Recipes/broccoli-salad.jpg",
+    "time": "19 min",
+    "type": ["Sommermad"],
+    "servings": 4,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "1 stk aubergine",
+      "2 stk peberfrugt",
+      "3 dl tomater",
+      "1 dl æg",
+      "2 spsk æg"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Steg ingredienserne på en pande i olie."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Krydret linsegryde",
+    "image": "/assets/Recipes/krydret-linsegryde.jpg",
+    "time": "29 min",
+    "type": ["Glutenfri", "Frokost"],
+    "servings": 2,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "3 stk quinoa",
+      "1 dl peberfrugt",
+      "3 dl løg",
+      "2 spsk dijonsennep",
+      "1 spsk fløde",
+      "3 dl peberfrugt",
+      "2 dl spinat",
+      "2 dl pasta"
+    ],
+    "instructions": [
+      "Server varm – gerne med frisk brød.",
+      "Hak grøntsagerne groft.",
+      "Lad retten simre i 10 minutter.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Hummus toast",
+    "image": "/assets/Recipes/hummus-toast.jpg",
+    "time": "44 min",
+    "type": ["Hurtigt", "Frokost", "Aftensmad"],
+    "servings": 2,
+    "tip": "Prøv at tilsætte lidt chili for ekstra varme.",
+    "ingredients": [
+      "1 dl quinoa",
+      "3 dl basilikum",
+      "2 spsk løg",
+      "2 spsk fløde",
+      "3 stk peberfrugt",
+      "2 dl mælk"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Hak grøntsagerne groft.",
+      "Server varm – gerne med frisk brød.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Steg ingredienserne på en pande i olie.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Bagte rodfrugter",
+    "image": "/assets/Recipes/bagte-rodfrugter.jpg",
+    "time": "42 min",
+    "type": ["Aftensmad", "Sommermad"],
+    "servings": 5,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "2 dl tomater",
+      "1 dl karry",
+      "1 spsk fløde",
+      "1 stk løg",
+      "1 dl spinat",
+      "1 dl peberfrugt",
+      "3 stk spinat"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Steg ingredienserne på en pande i olie.",
+      "Smag til med salt, peber og citron.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Pitabrød med falafel",
+    "image": "/assets/Recipes/Pita-med-falafler.jpg",
+    "time": "39 min",
+    "type": ["Vegetarisk", "Italiensk"],
+    "servings": 6,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "1 dl kikærter",
+      "1 spsk aubergine",
+      "3 spsk peberfrugt",
+      "2 spsk mælk",
+      "3 stk aubergine",
+      "3 dl peberfrugt",
+      "2 spsk mælk",
+      "2 spsk spinat"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Server varm – gerne med frisk brød.",
+      "Hak grøntsagerne groft.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Søde kartoffelbåde",
+    "image": "/assets/Recipes/sweet-potato-fries.jpg",
+    "time": "42 min",
+    "type": ["Vegansk", "Sommermad", "Sundt"],
+    "servings": 4,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "2 stk squash",
+      "2 stk løg",
+      "1 stk aubergine",
+      "2 spsk mælk",
+      "1 dl aubergine",
+      "1 stk peberfrugt"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Server varm – gerne med frisk brød.",
+      "Forvarm ovnen til 200 grader.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Vegetarisk lasagne",
+    "image": "/assets/Recipes/vegetarian-lasagna.jpg",
+    "time": "51 min",
+    "type": ["Hurtigt", "Vegetarisk"],
+    "servings": 2,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "1 dl squash",
+      "3 dl olivenolie",
+      "1 spsk peberfrugt",
+      "2 spsk squash",
+      "3 stk karry",
+      "3 stk olivenolie",
+      "2 stk løg",
+      "2 spsk fløde"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Hak grøntsagerne groft.",
+      "Server varm – gerne med frisk brød.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Pastasalat med edamame",
+    "image": "/assets/Recipes/pastasalat-med-edamame.jpg",
+    "time": "32 min",
+    "type": ["Aftensmad", "Vegansk"],
+    "servings": 6,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "2 stk spinat",
+      "2 stk basilikum",
+      "3 dl løg",
+      "1 dl karry",
+      "3 dl fløde",
+      "1 spsk squash",
+      "1 stk quinoa",
+      "2 dl kikærter"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Lad retten simre i 10 minutter.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Bruschetta",
+    "image": "/assets/Recipes/bruschetta.jpg",
+    "time": "25 min",
+    "type": ["Italiensk"],
+    "servings": 3,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "3 stk kikærter",
+      "1 stk quinoa",
+      "3 spsk æg",
+      "2 dl dijonsennep",
+      "3 dl dijonsennep",
+      "3 spsk fløde",
+      "2 dl fløde",
+      "3 dl tomater"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Hak grøntsagerne groft.",
+      "Steg ingredienserne på en pande i olie.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Ratatouille",
+    "image": "/assets/Recipes/ratatouille.jpg",
+    "time": "21 min",
+    "type": ["Sundt", "Vegetarisk"],
+    "servings": 5,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "2 stk olivenolie",
+      "1 dl spinat",
+      "2 stk kokosmælk",
+      "2 dl peberfrugt",
+      "1 dl fløde",
+      "3 spsk æg"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Zucchinipandekager",
+    "image": "/assets/Recipes/zucchini-pancakes.jpg",
+    "time": "54 min",
+    "type": ["Italiensk", "Aftensmad", "Vegetarisk"],
+    "servings": 6,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "1 spsk tomater",
+      "2 dl quinoa",
+      "3 spsk pasta",
+      "3 dl løg",
+      "2 dl æg",
+      "3 spsk feta",
+      "2 dl tomater",
+      "2 stk kikærter"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Steg ingredienserne på en pande i olie.",
+      "Bland det hele sammen i en stor skål.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Hak grøntsagerne groft."
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Couscoussalat",
+    "image": "/assets/Recipes/couscous-salat.jpg",
+    "time": "20 min",
+    "type": ["Glutenfri", "Frokost"],
+    "servings": 5,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "2 spsk spinat",
+      "1 spsk peberfrugt",
+      "2 spsk aubergine",
+      "1 spsk tomater",
+      "3 spsk spinat",
+      "2 stk dijonsennep"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Forvarm ovnen til 200 grader.",
+      "Server varm – gerne med frisk brød.",
+      "Smag til med salt, peber og citron.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Æggekage med grønt",
+    "image": "/assets/Recipes/green-omelet.jpg",
+    "time": "40 min",
+    "type": ["Glutenfri"],
+    "servings": 3,
+    "tip": "Tilføj lidt citronsaft for ekstra friskhed.",
+    "ingredients": [
+      "2 spsk quinoa",
+      "2 spsk olivenolie",
+      "3 dl æg",
+      "2 stk peberfrugt",
+      "1 stk kokosmælk",
+      "1 spsk kokosmælk",
+      "3 dl løg",
+      "3 spsk hvidløg"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Lad retten simre i 10 minutter.",
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Shakshuka",
+    "image": "/assets/Recipes/shakshuka.jpg",
+    "time": "34 min",
+    "type": ["Vegetarisk", "Glutenfri"],
+    "servings": 5,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "2 dl dijonsennep",
+      "1 dl karry",
+      "3 spsk quinoa",
+      "2 dl spinat",
+      "1 spsk kikærter",
+      "3 spsk æg"
+    ],
+    "instructions": [
+      "Bland det hele sammen i en stor skål.",
+      "Hak grøntsagerne groft.",
+      "Server varm – gerne med frisk brød.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Wrap med hummus og grøntsager",
+    "image": "/assets/Recipes/hummus-wrap.jpg",
+    "time": "37 min",
+    "type": ["Sommermad", "Italiensk"],
+    "servings": 4,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "1 spsk basilikum",
+      "3 stk æg",
+      "3 dl aubergine",
+      "2 stk fløde",
+      "3 stk feta",
+      "3 dl fløde"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Steg ingredienserne på en pande i olie.",
+      "Smag til med salt, peber og citron.",
+      "Server varm – gerne med frisk brød.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Ovnbagte grøntsagsfrikadeller",
+    "image": "/assets/Recipes/groentsagsfrikadeller.jpg",
+    "time": "39 min",
+    "type": ["Hurtigt", "Frokost", "Sundt"],
+    "servings": 6,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "3 spsk tomater",
+      "1 spsk peberfrugt",
+      "2 spsk basilikum",
+      "3 spsk spinat",
+      "1 spsk hvidløg",
+      "3 dl tomater"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron.",
+      "Hak grøntsagerne groft.",
+      "Lad retten simre i 10 minutter.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Rødbedebøffer",
+    "image": "/assets/Recipes/roedbedeboeffer.jpg",
+    "time": "47 min",
+    "type": ["Glutenfri", "Italiensk"],
+    "servings": 2,
+    "tip": "Drys med ristede nødder for knas.",
+    "ingredients": [
+      "3 dl aubergine",
+      "3 dl mælk",
+      "1 spsk kokosmælk",
+      "2 stk hvidløg",
+      "2 dl æg"
+    ],
+    "instructions": [
+      "Smag til med salt, peber og citron.",
+      "Forvarm ovnen til 200 grader.",
+      "Bland det hele sammen i en stor skål.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Hak grøntsagerne groft."
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Veganske pirogger",
+    "image": "/assets/Recipes/veggie-pirogger.jpg",
+    "time": "59 min",
+    "type": ["Vegetarisk", "Italiensk"],
+    "servings": 6,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "1 dl aubergine",
+      "1 stk quinoa",
+      "2 dl mælk",
+      "1 dl tomater",
+      "2 spsk kikærter",
+      "3 stk feta",
+      "2 dl karry"
+    ],
+    "instructions": [
+      "Lad retten simre i 10 minutter.",
+      "Forvarm ovnen til 200 grader.",
+      "Server varm – gerne med frisk brød.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Hak grøntsagerne groft."
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Tærte med spinat og feta",
+    "image": "/assets/Recipes/groentsagstaerte.png",
+    "time": "38 min",
+    "type": ["Glutenfri"],
+    "servings": 2,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "1 spsk kokosmælk",
+      "3 dl kikærter",
+      "3 dl squash",
+      "3 spsk mælk",
+      "3 stk kokosmælk",
+      "1 dl løg"
+    ],
+    "instructions": [
+      "Server varm – gerne med frisk brød.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Linsesuppe",
+    "image": "/assets/Recipes/lins-soup.jpg",
+    "time": "59 min",
+    "type": ["Frokost", "Hurtigt"],
+    "servings": 4,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "1 stk aubergine",
+      "3 spsk basilikum",
+      "3 dl aubergine",
+      "1 spsk fløde",
+      "3 stk karry"
+    ],
+    "instructions": [
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Forvarm ovnen til 200 grader.",
+      "Steg ingredienserne på en pande i olie.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Ovnstegt selleri",
+    "image": "/assets/Recipes/sellerifritter.jpg",
+    "time": "51 min",
+    "type": ["Italiensk", "Hurtigt", "Glutenfri"],
+    "servings": 5,
+    "tip": "Pynt med friske krydderurter før servering.",
+    "ingredients": [
+      "2 dl kokosmælk",
+      "2 dl løg",
+      "3 spsk squash",
+      "3 dl løg",
+      "2 dl squash"
+    ],
+    "instructions": [
+      "Hak grøntsagerne groft.",
+      "Lad retten simre i 10 minutter.",
+      "Bland det hele sammen i en stor skål.",
+      "Forvarm ovnen til 200 grader.",
+      "Server varm – gerne med frisk brød."
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Sprøde kikærter i pitabrød",
+    "image": "/assets/Recipes/kikaerter-pitabroed.jpg",
+    "time": "51 min",
+    "type": ["Sommermad"],
+    "servings": 3,
+    "tip": "Tilføj lidt citronsaft for ekstra friskhed.",
+    "ingredients": [
+      "1 dl pasta",
+      "3 dl hvidløg",
+      "1 spsk squash",
+      "1 spsk kikærter",
+      "1 spsk pasta",
+      "2 stk aubergine"
+    ],
+    "instructions": [
+      "Kog pastaen efter anvisningen på pakken.",
+      "Forvarm ovnen til 200 grader.",
+      "Bland det hele sammen i en stor skål.",
+      "Server varm – gerne med frisk brød.",
+      "Lad retten simre i 10 minutter.",
+      "Hak grøntsagerne groft."
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Pasta primavera",
+    "image": "/assets/Recipes/PastaPrimavera.jpg",
+    "time": "35 min",
+    "type": ["Glutenfri", "Vegetarisk"],
+    "servings": 6,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "1 stk æg",
+      "3 stk peberfrugt",
+      "1 stk æg",
+      "2 spsk karry",
+      "3 spsk quinoa",
+      "2 dl aubergine",
+      "3 dl løg",
+      "1 spsk pasta"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Lad retten simre i 10 minutter.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Server varm – gerne med frisk brød."
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Linsedeller med tomatsalat",
+    "image": "/assets/Recipes/linsedeller.jpg",
+    "time": "55 min",
+    "type": ["Italiensk", "Frokost", "Vegansk"],
+    "servings": 2,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "3 dl peberfrugt",
+      "1 stk fløde",
+      "2 stk olivenolie",
+      "3 dl løg",
+      "2 spsk spinat",
+      "1 spsk fløde"
+    ],
+    "instructions": [
+      "Steg ingredienserne på en pande i olie.",
+      "Lad retten simre i 10 minutter.",
+      "Server varm – gerne med frisk brød.",
+      "Forvarm ovnen til 200 grader.",
+      "Smag til med salt, peber og citron."
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Gulerodssuppe med kokos",
+    "image": "/assets/Recipes/gulerodssuppe.jpg",
+    "time": "39 min",
+    "type": ["Glutenfri", "Frokost"],
+    "servings": 5,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "2 stk spinat",
+      "2 spsk peberfrugt",
+      "3 spsk karry",
+      "3 stk kokosmælk",
+      "2 spsk dijonsennep",
+      "1 stk fløde",
+      "2 dl squash"
+    ],
+    "instructions": [
+      "Server varm – gerne med frisk brød.",
+      "Hak grøntsagerne groft.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Kog pastaen efter anvisningen på pakken."
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Vegansk burger",
+    "image": "/assets/Recipes/vegan-burger.jpg",
+    "time": "17 min",
+    "type": ["Sundt", "Frokost", "Vegansk"],
+    "servings": 6,
+    "tip": "Retten kan forberedes dagen før.",
+    "ingredients": [
+      "1 spsk karry",
+      "2 spsk quinoa",
+      "2 stk karry",
+      "1 dl quinoa",
+      "1 stk pasta"
+    ],
+    "instructions": [
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Bland det hele sammen i en stor skål.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Grøntsagswok",
+    "image": "/assets/Recipes/vegetarisk-wok.jpg",
+    "time": "50 min",
+    "type": ["Sundt", "Vegetarisk"],
+    "servings": 5,
+    "tip": "Smager også godt kold næste dag.",
+    "ingredients": [
+      "3 stk æg",
+      "3 stk feta",
+      "1 stk dijonsennep",
+      "2 dl feta",
+      "3 stk karry"
+    ],
+    "instructions": [
+      "Kog pastaen efter anvisningen på pakken.",
+      "Steg ingredienserne på en pande i olie.",
+      "Bland det hele sammen i en stor skål.",
+      "Smag til med salt, peber og citron.",
+      "Forvarm ovnen til 200 grader."
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Tabouleh",
+    "image": "/assets/Recipes/Tabouleh-salat.jpg",
+    "time": "29 min",
+    "type": ["Frokost", "Hurtigt", "Vegetarisk"],
+    "servings": 4,
+    "tip": "Server med en skefuld creme fraiche.",
+    "ingredients": [
+      "1 dl fløde",
+      "2 dl peberfrugt",
+      "2 dl kikærter",
+      "3 spsk aubergine",
+      "3 spsk quinoa",
+      "1 spsk dijonsennep",
+      "3 stk basilikum"
+    ],
+    "instructions": [
+      "Steg ingredienserne på en pande i olie.",
+      "Hak grøntsagerne groft.",
+      "Forvarm ovnen til 200 grader.",
+      "Bland det hele sammen i en stor skål.",
+      "Server varm – gerne med frisk brød.",
+      "Lad retten simre i 10 minutter."
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Bygotto med svampe",
+    "image": "/assets/Recipes/bygotto.jpg",
+    "time": "20 min",
+    "type": ["Frokost"],
+    "servings": 2,
+    "tip": "Skift grøntsagerne ud med det du har i køleskabet.",
+    "ingredients": [
+      "2 dl peberfrugt",
+      "1 stk dijonsennep",
+      "1 stk squash",
+      "3 spsk løg",
+      "1 dl løg",
+      "3 spsk fløde",
+      "2 spsk dijonsennep",
+      "3 stk hvidløg"
+    ],
+    "instructions": [
+      "Smag til med salt, peber og citron.",
+      "Steg ingredienserne på en pande i olie.",
+      "Hak grøntsagerne groft.",
+      "Bland det hele sammen i en stor skål.",
+      "Server varm – gerne med frisk brød."
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Sommersalat med jordbær",
+    "image": "/assets/Recipes/Sommersalat-med-jordbaer.jpg",
+    "time": "23 min",
+    "type": ["Vegetarisk", "Frokost", "Aftensmad"],
+    "servings": 3,
+    "tip": "Tilføj lidt citronsaft for ekstra friskhed.",
+    "ingredients": [
+      "2 stk mælk",
+      "3 dl olivenolie",
+      "1 stk spinat",
+      "3 dl dijonsennep",
+      "3 spsk aubergine",
+      "3 dl dijonsennep"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200 grader.",
+      "Kog pastaen efter anvisningen på pakken.",
+      "Steg ingredienserne på en pande i olie.",
+      "Server varm – gerne med frisk brød.",
+      "Bland det hele sammen i en stor skål."
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Ovnbagte Kartofler med Rosmarin",
+    "image": "/assets/Recipes/ovnbagte-kartofler.jpeg",
+    "time": "45 minutter",
+    "type": ["Tilbehør", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "800 g kartofler",
+      "2 spsk olivenolie",
+      "1 tsk tørret rosmarin",
+      "Salt og peber"
+    ],
+    "instructions": [
+      "Forvarm ovnen til 200°C.",
+      "Skær kartoflerne i både og læg dem på en bageplade.",
+      "Dryp med olie, krydr med rosmarin, salt og peber.",
+      "Bag i 35-40 minutter til de er sprøde og gyldne."
+    ],
+    "tip": "Læg et stykke bagepapir under for nem rengøring."
+  },
+  {
+    "id": 47,
+    "title": "Stegte Champignoner med Hvidløg",
+    "image": "/assets/Recipes/stegte-champignon.jpg",
+    "time": "15 minutter",
+    "type": ["Tilbehør", "Vegansk"],
+    "servings": 2,
+    "ingredients": [
+      "250 g champignoner",
+      "2 fed hvidløg",
+      "1 spsk olivenolie",
+      "Salt og peber"
+    ],
+    "instructions": [
+      "Skær champignonerne i skiver.",
+      "Varm olien op og steg hvidløg kort.",
+      "Tilsæt svampe og steg i 8-10 minutter.",
+      "Smag til med salt og peber."
+    ],
+    "tip": "Tilføj lidt balsamico for ekstra dybde."
+  },
+  {
+    "id": 48,
+    "title": "Grillede Majskolber med Smør",
+    "image": "/assets/Recipes/grillede-majskolber.jpg",
+    "time": "20 minutter",
+    "type": ["Tilbehør", "Sommermad", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": ["4 majskolber", "2 spsk smør", "Salt"],
+    "instructions": [
+      "Kog eller grill majskolberne i 10-15 minutter.",
+      "Smør med smør og drys med salt.",
+      "Server straks."
+    ],
+    "tip": "Prøv med kryddersmør for variation."
+  },
+  {
+    "id": 49,
+    "title": "Coleslaw med Creme Fraiche",
+    "image": "/assets/Recipes/coleslaw.jpg",
+    "time": "20 minutter + trække tid",
+    "type": ["Tilbehør"],
+    "servings": 6,
+    "ingredients": [
+      "300 g hvidkål",
+      "2 gulerødder",
+      "1 dl creme fraiche",
+      "1 spsk citronsaft",
+      "Salt og peber"
+    ],
+    "instructions": [
+      "Snit kål og riv gulerødder.",
+      "Rør creme fraiche med citronsaft, salt og peber.",
+      "Bland det hele og lad trække 1 time."
+    ],
+    "tip": "Tilføj lidt æble for friskhed."
+  },
+  {
+    "id": 50,
+    "title": "Bagte Søde Kartofler med Feta",
+    "image": "/assets/Recipes/bagte-soede-kartofler.jpg",
+    "time": "35 minutter",
+    "type": ["Tilbehør", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "2 store søde kartofler",
+      "100 g feta",
+      "2 spsk olivenolie",
+      "Frisk timian"
+    ],
+    "instructions": [
+      "Skær kartoflerne i skiver og læg på bagepapir.",
+      "Dryp med olie og bag 25-30 minutter ved 200°C.",
+      "Top med smuldret feta og timian."
+    ],
+    "tip": "Smager også godt kolde i salater."
+  },
+  {
+    "id": 51,
+    "title": "Kold Pastasalat med Pesto",
+    "image": "/assets/Recipes/pastasalat-med-pesto.jpg",
+    "time": "25 minutter",
+    "type": ["Tilbehør", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "300 g pasta",
+      "100 g cherrytomater",
+      "2 spsk grøn pesto",
+      "50 g rucola"
+    ],
+    "instructions": [
+      "Kog pasta og skyl under koldt vand.",
+      "Halver tomater og bland med pasta og pesto.",
+      "Vend rucola i lige før servering."
+    ],
+    "tip": "Kan laves dagen før og opbevares på køl."
+  },
+  {
+    "id": 52,
+    "title": "Broccolisalat med Bacon og Solsikkekerner",
+    "image": "/assets/Recipes/broccoli-salat-bacon.jpg",
+    "time": "20 minutter",
+    "type": ["Tilbehør"],
+    "servings": 4,
+    "ingredients": [
+      "1 hoved broccoli",
+      "100 g bacon i tern",
+      "2 spsk solsikkekerner",
+      "2 spsk mayonnaise",
+      "1 tsk æbleeddike"
+    ],
+    "instructions": [
+      "Del broccolien i små buketter.",
+      "Steg bacon sprødt og afdryp.",
+      "Rist kerner let på tør pande.",
+      "Rør mayo og eddike sammen og vend med det hele."
+    ],
+    "tip": "Broccoli kan blancheres kort hvis ønsket."
+  },
+  {
+    "id": 53,
+    "title": "Tomatsalat med Mozzarella",
+    "image": "/assets/Recipes/Tomatsalat-med-mozzarella.jpg",
+    "time": "10 minutter",
+    "type": ["Tilbehør", "Vegetarisk", "Sommermad"],
+    "servings": 2,
+    "ingredients": [
+      "2 store tomater",
+      "1 kugle mozzarella",
+      "Frisk basilikum",
+      "1 spsk olivenolie",
+      "Salt og peber"
+    ],
+    "instructions": [
+      "Skær tomat og mozzarella i skiver.",
+      "Anret med basilikum, dryp olie over.",
+      "Krydr med salt og peber."
+    ],
+    "tip": "Prøv med balsamico glaze for ekstra smag."
+  },
+  {
+    "id": 54,
+    "title": "Ristede Gulerødder med Honning",
+    "image": "/assets/Recipes/ristede-guleroedder.jpg",
+    "time": "30 minutter",
+    "type": ["Tilbehør", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "6 gulerødder",
+      "1 spsk honning",
+      "1 spsk olivenolie",
+      "Salt og timian"
+    ],
+    "instructions": [
+      "Skær gulerødder i stave.",
+      "Vend med honning, olie og krydderier.",
+      "Bag i 25 minutter ved 200°C."
+    ],
+    "tip": "Smager skønt med lidt frisk citronskal over."
+  },
+  {
+    "id": 55,
+    "title": "Quinoasalat med Agurk og Myntedressing",
+    "image": "/assets/Recipes/Quinoa-salat.jpg",
+    "time": "25 minutter",
+    "type": ["Tilbehør", "Vegansk"],
+    "servings": 4,
+    "ingredients": [
+      "200 g quinoa",
+      "1 agurk",
+      "2 spsk hakket frisk mynte",
+      "1 spsk citronsaft",
+      "1 spsk olivenolie"
+    ],
+    "instructions": [
+      "Kog quinoa og lad den køle af.",
+      "Skær agurk i tern og hak mynte.",
+      "Bland det hele med olie og citronsaft.",
+      "Server kold."
+    ],
+    "tip": "Tilføj granatæblekerner for en frisk twist."
+  },
+
+  {
+    "id": 56,
+    "title": "Chokolademousse",
+    "image": "/assets/Recipes/Chokolademousse.jpg",
+    "time": "2 timer inkl. køl",
+    "type": ["Dessert", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "100 g mørk chokolade",
+      "3 æg",
+      "2 spsk sukker",
+      "1 dl fløde"
+    ],
+    "instructions": [
+      "Smelt chokoladen og lad den køle let.",
+      "Pisk æggeblommer med sukker.",
+      "Vend chokolade i æggeblommerne.",
+      "Pisk æggehvider stive og vend i.",
+      "Pisk fløde og vend i til sidst.",
+      "Køl i mindst 1,5 time."
+    ],
+    "tip": "Server med friske bær eller lidt flagesalt."
+  },
+  {
+    "id": 57,
+    "title": "Klassisk Æblekage med Makroner",
+    "image": "/assets/Recipes/aeblekage.jpg",
+    "time": "45 minutter",
+    "type": ["Dessert"],
+    "servings": 6,
+    "ingredients": [
+      "4 æbler",
+      "2 spsk sukker",
+      "1 tsk kanel",
+      "100 g makroner",
+      "2 dl piskefløde"
+    ],
+    "instructions": [
+      "Skræl og skær æbler i tern og kog med sukker og kanel.",
+      "Knus makronerne groft.",
+      "Læg skiftevis æblekompot og makroner i glas.",
+      "Top med flødeskum og evt. kanel."
+    ],
+    "tip": "Smager ekstra godt med lidt ribsgelé."
+  },
+  {
+    "id": 58,
+    "title": "Citronfromage",
+    "image": "/assets/Recipes/citronfromage.jpg",
+    "time": "3 timer inkl. køl",
+    "type": ["Dessert", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "2 blade husblas",
+      "2 æg",
+      "1 dl sukker",
+      "1 dl citronsaft",
+      "1 dl piskefløde"
+    ],
+    "instructions": [
+      "Udblød husblas i koldt vand.",
+      "Pisk æggeblommer med sukker og tilsæt citronsaft.",
+      "Smelt husblas og vend i.",
+      "Pisk æggehvider og flødeskum og vend begge i.",
+      "Stil på køl i mindst 2 timer."
+    ],
+    "tip": "Top med citronmelisse eller revet skal."
+  },
+  {
+    "id": 59,
+    "title": "Chokoladekage i Kop",
+    "image": "/assets/Recipes/chokolade-mug-cake.jpg",
+    "time": "5 minutter",
+    "type": ["Dessert", "Vegetarisk"],
+    "servings": 1,
+    "ingredients": [
+      "3 spsk mel",
+      "2 spsk sukker",
+      "1 spsk kakao",
+      "2 spsk mælk",
+      "1 spsk olie",
+      "1 knsp bagepulver"
+    ],
+    "instructions": [
+      "Bland alle ingredienser i en stor kop.",
+      "Mikroovn i ca. 1 minut og 30 sek.",
+      "Lad den køle lidt og spis direkte fra koppen."
+    ],
+    "tip": "Tilføj chokoladestykker for en smeltet midte."
+  },
+  {
+    "id": 60,
+    "title": "Bananpandekager",
+    "image": "/assets/Recipes/banan-pandekager.png",
+    "time": "15 minutter",
+    "type": ["Dessert", "Glutenfri"],
+    "servings": 2,
+    "ingredients": [
+      "2 modne bananer",
+      "2 æg",
+      "1 tsk vaniljesukker",
+      "Smør til stegning"
+    ],
+    "instructions": [
+      "Mos bananer og rør sammen med æg og vanilje.",
+      "Steg små pandekager i smør på middelvarme.",
+      "Server med frugt eller sirup."
+    ],
+    "tip": "Kan også bruges som morgenmad."
+  },
+  {
+    "id": 61,
+    "title": "Bagte Æbler med Kanel og Nødder",
+    "image": "/assets/Recipes/baked_apple.jpg",
+    "time": "25 minutter",
+    "type": ["Dessert", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "4 æbler",
+      "2 spsk hakkede nødder",
+      "2 spsk rosiner",
+      "2 tsk kanel",
+      "1 spsk honning"
+    ],
+    "instructions": [
+      "Skær kernehuset ud og fyld æblerne med nødder, rosiner og kanel.",
+      "Dryp med honning.",
+      "Bag ved 180°C i ca. 20 minutter."
+    ],
+    "tip": "Server med en klat creme fraiche eller vaniljeis."
+  },
+  {
+    "id": 62,
+    "title": "Jordbær med Fløde og Sukker",
+    "image": "/assets/Recipes/Jordbaer-med-floede.jpg",
+    "time": "5 minutter",
+    "type": ["Dessert", "Sommermad"],
+    "servings": 2,
+    "ingredients": [
+      "250 g friske jordbær",
+      "2 spsk sukker",
+      "1 dl piskefløde"
+    ],
+    "instructions": [
+      "Skyl og nip jordbær.",
+      "Drys med sukker og lad trække i 5 minutter.",
+      "Hæld fløde over og server straks."
+    ],
+    "tip": "Brug evt. flormelis og et strejf vanilje."
+  },
+  {
+    "id": 63,
+    "title": "Havregrynskugler",
+    "image": "/assets/Recipes/havregrynskugler.jpg",
+    "time": "20 minutter + køletid",
+    "type": ["Dessert", "Vegansk"],
+    "servings": "20 stk",
+    "ingredients": [
+      "100 g havregryn",
+      "100 g sukker",
+      "2 spsk kakao",
+      "100 g margarine",
+      "Kokosmel til at rulle i"
+    ],
+    "instructions": [
+      "Rør alle ingredienser sammen.",
+      "Form til små kugler og tril i kokos.",
+      "Sæt på køl i mindst 1 time."
+    ],
+    "tip": "Kan fryses og tages op efter behov."
+  },
+  {
+    "id": 64,
+    "title": "Pandekager med Syltetøj",
+    "image": "/assets/Recipes/pandekage-syltetoej.jpg",
+    "time": "30 minutter",
+    "type": ["Dessert"],
+    "servings": 4,
+    "ingredients": [
+      "2 æg",
+      "3 dl mælk",
+      "150 g hvedemel",
+      "1 knsp salt",
+      "Smør til stegning",
+      "Syltetøj til servering"
+    ],
+    "instructions": [
+      "Pisk æg, mælk, mel og salt sammen.",
+      "Steg tynde pandekager i smør.",
+      "Server med syltetøj eller sukker."
+    ],
+    "tip": "Tilføj vanilje eller kardemomme for smag."
+  },
+  {
+    "id": 65,
+    "title": "Frugtsalat med Råcreme",
+    "image": "/assets/Recipes/frugtsalat-med-racreme.jpg",
+    "time": "20 minutter",
+    "type": ["Dessert", "Vegetarisk"],
+    "servings": 4,
+    "ingredients": [
+      "2 æbler",
+      "2 bananer",
+      "1 appelsin",
+      "1 dl fløde",
+      "1 æggeblomme",
+      "1 spsk sukker"
+    ],
+    "instructions": [
+      "Skær frugten i tern.",
+      "Pisk fløden let.",
+      "Rør æggeblomme med sukker og vend i fløden.",
+      "Bland med frugten og server."
+    ],
+    "tip": "Tilføj nødder eller chokolade for ekstra crunch."
+  }
+]
